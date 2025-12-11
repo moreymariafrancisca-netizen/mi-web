@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <title>PROPOSTA DE CORRECCIÓ</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f2f2f2; /* blanco / gris claro */
+      margin: 0;
+      padding: 40px;
+      color: #000; /* texto negro */
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Título animado (se mantiene con color bonito) */
+    h1 {
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      font-size: 3rem;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      margin-top: 0;
+
+      background: linear-gradient(45deg, #ff4da6, #4dd6ff, #ffd54d, #b78bff);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+
+      animation: floatTitle 5s ease-in-out infinite,
+                 shiftGradient 8s ease infinite;
+    }
+
+    @keyframes floatTitle {
+      0%   { transform: translateY(0); }
+      50%  { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+
+    @keyframes shiftGradient {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .subtitles {
+      margin: 50px auto;
+      max-width: 800px;
+      font-size: 1.2rem;
+      background: #ffffff; /* recuadro blanco */
+      padding: 20px 30px;
+      border-radius: 10px;
+      border: 1px solid #ddd; /* borde suave */
+      color: #000; /* texto negro */
+    }
+
+    .item {
+      margin-bottom: 20px;
+    }
+
+    .time {
+      font-weight: bold;
+      color: #333; /* gris oscuro */
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>PROPOSTA DE CORRECCIÓ</h1>
+
+  <div class="subtitles">
+
+    <div class="item">
+      <div class="time">1 — 00:00:00,000 → 00:00:03,443</div>
+      Sense ells, crec que no seríem res.
+    </div>
+
+    <div class="item">
+      <div class="time">2 — 00:00:03,443 → 00:00:06,843</div>
+      S'ha vist que hi ha una connexió brutal.
+    </div>
+
+    <div class="item">
+      <div class="time">3 — 00:00:06,843 → 00:00:09,773</div>
+      i diumenge a les vuit d’es capvespre
+    </div>
+
+    <div class="item">
+      <div class="time">4 — 00:00:09,773 → 00:00:14,403</div>
+      allà a Son Moix, hem de superar,<br>
+      hem de posar sa millor entrada.
+    </div>
+
+    <div class="item">
+      <div class="time">5 — 00:00:14,403 → 00:00:18,353</div>
+      i això ens donarà un empenta<br>
+      que en el moment difícil
+    </div>
+
+    <div class="item">
+      <div class="time">6 — 00:00:18,353 → 00:00:20,443</div>
+      que les tendrem com a cada partit, no?
+    </div>
+
+    <div class="item">
+      <div class="time">7 — 00:00:20,443 → 00:00:23,613</div>
+      perquè al final la segona divisió<br>
+      és molt complicada.
+    </div>
+
+    <div class="item">
+      <div class="time">8 — 00:00:23,613 → 00:00:25,273</div>
+      Cada partit s'ha demostrat
+    </div>
+
+    <div class="item">
+      <div class="time">9 — 00:00:25,273 → 00:00:28,643</div>
+      que has de suar a tinta per treure els tres punts.
+    </div>
+
+  </div>
+
+</body>
+</html>
